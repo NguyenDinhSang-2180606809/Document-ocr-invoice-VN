@@ -1,0 +1,8 @@
+# OCR và xử lý tài liệu
+pytesseract           # Thư viện OCR
+opencv-python         # Xử lý hình ảnh
+numpy                 # Thư viện toán học
+pillow                # Xử lý hình ảnh
+pdf2image             # Chuyển PDF sang hình ảnh
+transformers          # Hỗ trợ MLLM (ví dụ: mô hình ngôn ngữ)
+torch                 # Hỗ trợ học sâu cho MLLM/Qwen
